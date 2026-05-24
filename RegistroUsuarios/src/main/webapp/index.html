@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Licores 24/7 - Administrador de Inventario</title>
+    <meta charset="UTF-8">
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .contenedor{
+            background-color: #1e1e1e;
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px #8000ff;
+            text-align: center;
+        }
+
+        h1{
+            color: #b366ff;
+            margin-bottom: 5px;
+        }
+
+        h3{
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        label{
+            color: white;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"]{
+            width: 90%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        input[type="submit"]{
+            background-color: #8000ff;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 95%;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover{
+            background-color: #9933ff;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Licores 24/7</h1>
+        <h3>Administrador de Inventario</h3>
+
+        <form action="RegistroServlet" method="post">
+
+            <label>Usuario</label><br>
+            <input type="text" name="usuario"><br>
+
+            <label>Contraseña</label><br>
+            <input type="password" name="password"><br>
+
+            <input type="submit" value="Iniciar Sesión">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
